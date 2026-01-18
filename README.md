@@ -87,3 +87,6 @@ Me gusta trabajar con datos y crear visualizaciones que ayuden a entender mejor 
     *Este repositorio contiene un script sh que te permite cargar una consulta SQLite y visualizar el resultado como un data frame utilizando Python (Pandas).*\
     [**Ver más**](https://github.com/alejandrosb/script_bash_python_sqlite)
 
+-   **Simulación Monte Carlo - Ventas de Electrónicos**\
+    *Este repositorio contiene el código para una simulación Monte Carlo que modela las ventas de productos electrónicos en USD utilizando Python y Streamlit.*\
+    [**Ver más**](https://github.com/alejandrosb/simulador_Montecarlo_Python_Streamlit)
