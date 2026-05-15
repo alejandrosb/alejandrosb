@@ -90,3 +90,7 @@ Me gusta trabajar con datos y crear visualizaciones que ayuden a entender mejor 
 -   **Simulación Monte Carlo - Ventas de Electrónicos**\
     *Este repositorio contiene el código para una simulación Monte Carlo que modela las ventas de productos electrónicos en USD utilizando Python y Streamlit.*\
     [**Ver más**](https://github.com/alejandrosb/simulador_Montecarlo_Python_Streamlit)
+    
+-   **Dashboard de Ventas en R**\
+    *Este repositorio contiene un cuadro de mando dashboard para visualizar métricas de ventas. El proyecto está desarrollado en R Markdown.*\
+    [**Ver más**](https://github.com/alejandrosb/dashboard_R_Markdown)
