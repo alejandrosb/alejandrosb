@@ -94,3 +94,7 @@ Me gusta trabajar con datos y crear visualizaciones que ayuden a entender mejor 
 -   **Dashboard de Ventas en R**\
     *Este repositorio contiene un cuadro de mando dashboard para visualizar métricas de ventas. El proyecto está desarrollado en R Markdown.*\
     [**Ver más**](https://github.com/alejandrosb/dashboard_R_Markdown)
+    
+-   **Surtido inteligente con Python**\
+    *Este repositorio implementa un análisis tipo pareto para priorizar productos de mayor rotación y rentabilidad.*\
+    [**Ver más**](https://github.com/alejandrosb/surtido_inteligente)
